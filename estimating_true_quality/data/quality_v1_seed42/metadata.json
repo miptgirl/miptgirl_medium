@@ -1,0 +1,35 @@
+{
+  "tag": "quality_v1_seed42",
+  "seed": 42,
+  "judge_counts": [
+    [
+      "PASS",
+      "PASS",
+      276
+    ],
+    [
+      "PASS",
+      "FAIL",
+      24
+    ],
+    [
+      "FAIL",
+      "PASS",
+      35
+    ],
+    [
+      "FAIL",
+      "FAIL",
+      665
+    ]
+  ],
+  "production_counts": {
+    "PASS": 4500,
+    "FAIL": 500
+  },
+  "positive_label": "FAIL",
+  "tpr": 0.95,
+  "tnr": 0.92,
+  "pandas_version": "2.3.2",
+  "numpy_version": "1.26.4"
+}
